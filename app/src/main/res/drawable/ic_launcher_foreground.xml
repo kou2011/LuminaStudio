@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- stylized camera aperture / sunburst emblem -->
+    <path
+        android:fillColor="#FFC174"
+        android:pathData="M54,30 C67.25,30 78,40.75 78,54 C78,67.25 67.25,78 54,78 C40.75,78 30,67.25 30,54 C30,40.75 40.75,30 54,30 Z M54,38 C45.16,38 38,45.16 38,54 C38,62.84 45.16,70 54,70 C62.84,70 70,62.84 70,54 C70,45.16 62.84,38 54,38 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,43 L60,54 L54,65 L48,54 Z" />
+    <path
+        android:fillColor="#56E5A9"
+        android:pathData="M71,33 L73,37 L77,39 L73,41 L71,45 L69,41 L65,39 L69,37 Z" />
+</vector>
